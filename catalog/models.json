@@ -1,0 +1,30 @@
+{
+  "_readme": "可扩展的沙盒模型目录。客户端运行时从 https://raw.githubusercontent.com/viktoughman-gif/tps-demo-assets/main/catalog/models.json 拉取本文件并合并进 ADD 面板。要加模型只需在 items 里追加一条，push 后刷新即可，不用重新发布客户端。字段：label(必填，卡片名)、url(单地址) 或 urls(多镜像，按顺序尝试)、id(可选，稳定 key，缺省用 label)、credit(可选，来源署名)。只支持单文件 .glb；多文件 .gltf + bin + 贴图的打包资源需要先合成 glb。",
+  "version": 1,
+  "items": [
+    {
+      "id": "astronaut",
+      "label": "ASTRONAUT",
+      "urls": [
+        "https://modelviewer.dev/shared-assets/models/Astronaut.glb"
+      ],
+      "credit": "Google Poly, CC-BY"
+    },
+    {
+      "id": "neil_armstrong",
+      "label": "NEIL ARMSTRONG",
+      "urls": [
+        "https://modelviewer.dev/shared-assets/models/NeilArmstrong.glb"
+      ],
+      "credit": "Smithsonian, CC0"
+    },
+    {
+      "id": "shishkebab",
+      "label": "SHISH KEBAB",
+      "urls": [
+        "https://modelviewer.dev/shared-assets/models/shishkebab.glb"
+      ],
+      "credit": "Khronos glTF sample, CC-BY"
+    }
+  ]
+}
